@@ -1,0 +1,28 @@
+# environnement python
+rag_env/
+venv/
+
+# fichiers python
+__pycache__/
+*.pyc
+
+# variables sensibles
+.env
+
+# data
+data/ 
+
+# données lourdes
+data/raw/.gitkeep
+data/clean/.gitkeep
+data/faiss/.gitkeep
+data/embeddings/.gitkeep
+data/processed/.gitkeep
+
+
+# garder seulement les tests
+!data/test/
+
+# système
+.DS_Store
+Thumbs.db

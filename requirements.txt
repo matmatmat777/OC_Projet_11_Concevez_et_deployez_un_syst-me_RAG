@@ -1,0 +1,10 @@
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-core==0.2.38
+langchain-mistralai==0.1.12
+mistralai==0.4.2
+faiss-cpu==1.8.0
+numpy==1.26.4
+python-dotenv==1.0.1
+requests==2.32.3
+tqdm==4.66.5
