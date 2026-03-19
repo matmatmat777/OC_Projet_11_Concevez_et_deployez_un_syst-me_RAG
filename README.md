@@ -35,24 +35,27 @@ MISTRALAI_API_KEY=<VOTRE_MISTRALAI_API_KEY>
 ```
 ## Structure du projet
 
-rag_events_project/
+rag_events_project/  
 │
-├─ src/
-│   ├─ create_ingestion.py      # Récupération et nettoyage des événements
-│   ├─ build_vectorstore.py     # Création et sauvegarde du FAISS index
-│   ├─ rag_chain.py             # Script principal du chatbot
-│
-├─ data/
-│   ├─ faiss/                   # Base FAISS sauvegardée
-│   └─ test/test_questions.json # Jeu de tests annoté
-│
-├─ tests/
-│   ├─ test_vectorstore.py
-│   └─ test_rag_with_annotations.py
-│
-├─ .env                        # Clés API
-├─ README.md
-└─ requirements.txt
+├─ src/  
+│   ├─ create_ingestion.py      # Récupération et nettoyage des événements  
+│   ├─ build_vectorstore.py     # Création et sauvegarde du FAISS index  
+│   ├─ rag_chain.py             # Script principal du chatbot  
+│  
+├─ data/  
+│   ├─ raw/                     # Données brutes    
+│   ├─ clean/                   # Données nettoyées    
+│   ├─ faiss/                   # Base FAISS sauvegardée  
+│   └─ test/test_questions.json # Jeu de tests annoté  
+│  
+├─ tests/  
+│   ├─ test_vectorstore.py  
+│   ├─ test_ingestion.py   
+│   └─ test_rag_with_annotations.py  
+│  
+├─ .env                        # Clés API  
+├─ README.md  
+└─ requirements.txt  
 
 ## Utilisation
 
@@ -76,14 +79,13 @@ Pour quitter : exit
 
 ## Tests
 
-Tester la vectorstore :
+Tester la vectorstore
+Tester le RAG avec jeu de questions annoté
+Tester l'ingestion
 ```
-python tests/test_vectorstore.py
+pytest -v
 ```
-Tester le RAG avec jeu de questions annoté :
-```
-python tests/test_rag_with_annotations.py
-```
+
 
 ## Note
 

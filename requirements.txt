@@ -8,3 +8,4 @@ numpy==1.26.4
 python-dotenv==1.0.1
 requests==2.32.3
 tqdm==4.66.5
+pytest>=7.4.0
