@@ -94,3 +94,16 @@ RAG = load_rag()
 def query_rag(question: str):
     response = RAG.invoke(question)
     return response["result"]
+
+# -----------------------------
+# CLI test
+# -----------------------------
+if __name__ == "__main__":
+    while True:
+        question = input("\nPose ta question (exit pour quitter) : ")
+        if question.lower() == "exit":
+            break
+
+        answer = query_rag(question)
+        print("\n=== RÉPONSE ===\n")
+        print(answer)
